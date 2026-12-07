@@ -3,8 +3,7 @@
     display: block;
 }
 
-Chào mừng đến Mobile Shop 
-.intro {
+Chào mừng đến Mobile Shop .intro {
     text-align: center;
     padding: 30px 60px 0 60px;
 }
@@ -37,4 +36,9 @@ Chào mừng đến Mobile Shop
     font-size: 14px;
     height: 46px;
     margin-bottom: 10px;
+}
+
+/* Nút nhập tên trong phầ n lời chào */
+.intro .btn {
+    margin-top: 10px;
 }
