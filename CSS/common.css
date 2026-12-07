@@ -109,3 +109,21 @@ body {
     text-align: center;
     padding: 20px;
 }
+
+/* 7. Trạng thái cử a hàng ơ ̉ footer (dùng cho JavaScript) */
+.status-open {
+    color: #2ecc71;
+    font-weight: bold;
+}
+
+.status-closed {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+/* 8. The ̉ <button> dùng class btn: bo ̉ viề n mặc định */
+button.btn {
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+}
