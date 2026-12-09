@@ -127,3 +127,56 @@
     text-align: center;
     padding: 20px;
 }
+
+/* ===== TÍNH TIỀ N ĐƠN HÀNG ===== */
+.order-section {
+    background-color: #ecf0f1;
+}
+
+.order-box {
+    width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-top: 4px solid #f39c12;
+}
+
+.order-box label {
+    display: block;
+    font-weight: bold;
+    margin: 10px 0 5px 0;
+}
+
+.order-box select,
+.order-box input[type="number"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #cccccc;
+    font-size: 15px;
+}
+
+.order-box .checkbox-label {
+    font-weight: normal;
+}
+
+.order-box .btn {
+    margin-top: 10px;
+}
+
+/* Khung kết quả măc định ẩn viền, JavaScript sẽ gán thêm class */
+.order-result {
+    margin-top: 15px;
+}
+
+.success {
+    padding: 10px;
+    border-left: 4px solid #27ae60;
+    background-color: #eafaf1;
+}
+
+.error {
+    padding: 10px;
+    border-left: 4px solid #e74c3c;
+    background-color: #fdedec;
+    color: #c0392b;
+}
