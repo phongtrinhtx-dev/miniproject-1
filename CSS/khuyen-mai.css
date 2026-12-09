@@ -56,3 +56,40 @@
     color: #e74c3c;
     letter-spacing: 5px;
 }
+
+/* ===== KIỂM TRA MÃ GIẢM GIÁ ===== */
+.coupon-check {
+    width: 600px;
+    margin: 20px auto 0 auto;
+    text-align: center;
+}
+
+.coupon-check h3 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.coupon-check input {
+    width: 220px;
+    padding: 8px;
+    border: 1px solid #cccccc;
+    font-size: 15px;
+}
+
+.coupon-result {
+    margin-top: 15px;
+    text-align: left;
+}
+
+.success {
+    padding: 10px;
+    border-left: 4px solid #27ae60;
+    background-color: #eafaf1;
+}
+
+.error {
+    padding: 10px;
+    border-left: 4px solid #e74c3c;
+    background-color: #fdedec;
+    color: #c0392b;
+}
