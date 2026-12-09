@@ -93,3 +93,69 @@
     background-color: #fdedec;
     color: #c0392b;
 }
+
+/* ===== BẢNG TÍNH TRẢ GÓP ===== */
+.installment-section {
+    background-color: #ecf0f1;
+}
+
+.installment-form {
+    text-align: center;
+}
+
+.installment-form label {
+    font-weight: bold;
+    margin: 0 5px 0 15px;
+}
+
+.installment-form select {
+    padding: 6px;
+    font-size: 15px;
+}
+
+.installment-form .btn {
+    margin-left: 15px;
+}
+
+.installment-summary {
+    text-align: center;
+    margin: 15px 0;
+    font-style: italic;
+}
+
+.installment-table {
+    width: 600px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+.installment-table th,
+.installment-table td {
+    border: 1px solid #dddddd;
+    padding: 8px;
+    text-align: center;
+}
+
+.installment-table th {
+    background-color: #2c3e50;
+    color: #ffffff;
+}
+
+.budget-box {
+    width: 600px;
+    margin: 20px auto 0 auto;
+    text-align: center;
+}
+
+.budget-box input {
+    width: 160px;
+    padding: 6px;
+    font-size: 15px;
+}
+
+#budget-result {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #2c3e50;
+}
