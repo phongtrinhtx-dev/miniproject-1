@@ -71,3 +71,36 @@ th {
     font-size: 16px;
     cursor: pointer;
 }
+
+/* ===== KIỂM TRA FORM BẰNG JAVASCRIPT ===== */
+.field-error {
+    color: #e74c3c;
+    font-size: 14px;
+}
+
+.count {
+    text-align: right;
+    font-size: 13px;
+    color: #999999;
+}
+
+.count.over {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+.form-result {
+    margin-top: 15px;
+    padding: 10px;
+}
+
+.form-result.success {
+    background-color: #eafaf1;
+    border-left: 4px solid #27ae60;
+}
+
+.form-result.error {
+    background-color: #fdedec;
+    border-left: 4px solid #e74c3c;
+    color: #c0392b;
+}

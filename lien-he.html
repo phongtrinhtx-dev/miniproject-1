@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="css/common.css">
     <link rel="stylesheet" href="css/doi-ngu.css">
     <script src="js/common.js" defer></script>
+    <script src="js/lien-he.js" defer></script>
 </head>
 
 <body>
@@ -58,14 +59,22 @@
         </div>
         <!-- ===== FORM LIÊN HỆ ===== -->
         <div class="section form-section">
-            <h2 class="section-title">Gửi tin nhắn cho chúng tôi</h2>
-            <form class="contact-form"> <label>Họ và tên</label> <input type="text" placeholder="Nhập họ và tên">
-                <label>Email</label> <input type="email" placeholder="Nhập email">
-                <label>Nội dung</label> <textarea rows="5" placeholder="Nhập nội dung tin nhắn"></textarea>
-                <button type="submit" class="btn">Gửi tin nhắn</button>
+            <h2 class="section-title">Gửi tin nhắn cho chúng tôi</h2>
+            <form class="contact-form" id="contact-form" novalidate> <label for="fullname">Họ và tên</label> <input
+                    type="text" id="fullname" placeholder="Nhập họ và tên">
+                <p class="field-error" id="fullname-error"></p>
+                <label for="email">Email</label> <input type="email" id="email" placeholder="Nhập email">
+                <p class="field-error" id="email-error"></p>
+                <label for="message">Nội dung</label>
+                <textarea id="message" rows="5" placeholder="Nhập nội dung tin nhắn"></textarea>
+                <p class="count" id="message-count">0/500 ký tự</p>
+                <p class="field-error" id="message-error"></p>
+                <button type="submit" class="btn">Gửi tin nhắn</button>
+                <p id="form-result"></p>
             </form>
         </div>
-        <!-- ===== FOOTER (giố ng nhau ơ ̉ mọi trang) ===== -->
+
+        <!-- ===== FOOTER (giống nhau ở mọi trang) ===== -->
         <div class="footer">
             <p>&copy; <span id="year">2026</span> Mobile Shop. Địa chỉ ̉: 123 Đường ABC, Quận 1, TP. Hồ Chí
                 Minh</p>
