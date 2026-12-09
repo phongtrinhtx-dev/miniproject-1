@@ -4,6 +4,8 @@
     <link rel="stylesheet" href="css/common.css">
     <link rel="stylesheet" href="css/san-pham.css">
     <script src="js/common.js" defer></script>
+    <script src="js/san-pham.js" defer></script>
+
 </head>
 
 <body>
@@ -72,9 +74,27 @@
         <h4> Lựa chọn những gì bạn muốn!</h4>
         <div class="clear">
         </div>
-        <!-- ===== FOOTER (giố ng nhau ơ ̉ mọi trang) ===== -->
+        <!-- ===== TÍNH TIỀ N ĐƠN HÀNG ===== -->
+        <div class="section order-section">
+            <h2 class="section-title">Tính tiền đơn hàng</h2>
+            <div class="order-box"> <label for="product-select">Chọn sản phẩm</label> <select id="product-select">
+                    <option value="5990000">Điện thoại A1 - 5.990.000 đ</option>
+                    <option value="7490000">Điện thoại B2 - 7.490.000 đ</option>
+                    <option value="3290000">Điện thoại C3 - 3.290.000 đ</option>
+                    <option value="9990000">Điện thoại D4 - 9.990.000 đ</option>
+                    <option value="4590000">Điện thoại E5 - 4.590.000 đ</option>
+                    <option value="6290000">Điện thoại F6 - 6.290.000 đ</option>
+                </select>
+                <label for="quantity">Số lượng (tối đa 5)</label> <input type="number" id="quantity" value="1">
+                <label class="checkbox-label"> <input type="checkbox" id="student"> Tôi là học sinh, sinh viên (giảm 5%)
+                </label>
+                <button type="button" id="btn-calc" class="btn">Tính tiền</button>
+                <p id="order-result" class="order-result"></p>
+            </div>
+        </div>
+        <!-- ===== FOOTER (giố ng nhau ở mọi trang) ===== -->
         <div class="footer">
-            <p>&copy; <span id="year">2026</span> Mobile Shop. Địa chỉ ̉: 123 Đường ABC, Quận 1, TP. Hồ Chí
+            <p>&copy; <span id="year">2026</span> Mobile Shop. Địa chỉ: 123 Đường ABC, Quận 1, TP. Hồ Chí
                 Minh</p>
             <p id="shop-status"></p>
         </div>
